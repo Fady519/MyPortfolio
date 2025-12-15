@@ -17,7 +17,7 @@ import JQuery from '../../assets/jquery-original.svg'
 import CSharp from '../../assets/csharp-original.svg'
 import DataBase from '../../assets/microsoftsqlserver-plain.svg'
 import Next from '../../assets/mongodb.svg'
-import MVC from '../../assets/png-clipart-net-mvc-logo-asp-net-mvc-logo-net-framework-model-view-controller-framework-text-logo.png'
+import MVC from '../../assets/mvc-logo.png'
 
 
 const skillsData = [
