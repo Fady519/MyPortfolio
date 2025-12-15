@@ -1,0 +1,115 @@
+.container_skills{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+
+}
+
+.container_skills .card_skill{
+    width: 24%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid var(--color-bg-variant);
+    padding: 10px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+
+    transition: var(--transition);
+    cursor: pointer;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.container_skills .card_skill:hover {
+    transform: translateY(-5px);
+    background: var(--color-bg-variant);
+    border-color: var(--color-primary);
+    box-shadow: 0 0 15px rgba(77,181,255,0.4);
+}
+
+.container_skills .card_skill .icon{
+    width: 65px;
+    height: 65px;
+    padding: 7px;
+    border-radius: 10px;
+    background: var(--color-bg-variant);
+
+}
+
+.container_skills .card_skill:hover .icon img {
+    transform: scale(1.1);
+    transition: var(--transition);
+}
+
+
+.container_skills .card_skill h4{
+    font-size: 16px;
+
+}
+
+.container_skills .card_skill p{
+    font-size: 14px;
+
+}
+
+.skills .top_section h5{
+    font-size: 1.5rem;
+}
+
+/* Progress Bar */
+.progress {
+    width: 100%;
+    height: 6px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 5px;
+    overflow: hidden;
+    margin-top: 5px;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 0;
+    background: var(--color-primary);
+    transition: width 0.8s ease-in-out;
+}
+
+/* Hover Effect */
+.card_skill:hover .progress-fill {
+    width: 85%;  /* تقدر تغير النسبة لكل skill لو عايز */
+}
+
+
+/* Responsive */
+/* Tablet */
+@media (max-width: 1024px) {
+    .container_skills .card_skill{
+        width: 48%;
+    }
+}
+
+/* Mopile */
+@media (max-width: 600px) {
+
+    .container_skills .card_skill{
+        width: 49%;
+    }
+
+    .container_skills .card_skill .icon{
+        width: 50px;
+        height: 50px;
+        padding: 5px;
+    }
+
+    .container_skills .card_skill h4{
+        font-size: 13px;
+
+    }
+
+    .container_skills .card_skill p{
+        font-size: 10px;
+
+    }
+}
+
+

@@ -1,0 +1,149 @@
+/* .footer{
+    background: var(--color-primary);
+    padding: 40px 0;
+    text-align: center;
+    font-size: 14px;
+    margin-top: 100px;
+}
+
+.footer a{
+    color: var(--color-bg);
+    
+}
+
+.footer_logo{
+    font-size: 25px;
+    font-weight: 500;
+    margin-bottom: 30px;
+    display: inline-block;
+}
+
+.permalinks{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin: 0 auto 30px;
+
+}
+
+.footer_socials{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 40px;
+
+}
+
+.footer_socials a{
+    background: var(--color-bg);
+    color: var(--color-wihte);
+    padding: 12px;
+    border-radius: 10px;
+    display: flex;
+    border: 1px solid transparent;
+    transition: var(--treansition);
+
+}
+
+.footer_socials a:hover{
+    background: transparent;
+    border-color: var(--color-bg);
+}
+
+.footer_copyright{
+    margin-bottom: 4rem;
+    color: var(--color-bg);
+}
+
+.footer_copyright a{
+    color: var(--color-wihte);
+} */
+
+
+
+.footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    background: var(--color-primary);
+    padding: 40px 0;
+    font-size: 14px;
+    margin-top: 100px;
+}
+
+.footer a {
+    color: var(--color-white);
+    transition: var(--transition);
+}
+
+.footer_logo {
+    font-size: 25px;
+    font-weight: 500;
+    margin-bottom: 30px;
+    display: inline-block;
+}
+
+.permalinks {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin: 0 auto 30px;
+    font-size: 16px;
+}
+
+.footer_socials {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.footer_socials a {
+    background: var(--color-bg);
+    color: var(--color-white);
+    padding: 12px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid transparent;
+    transition: all 0.3s ease;
+    
+}
+
+.footer_socials a:hover {
+    background: transparent;
+    border-color: var(--color-bg);
+    color: var(--color-bg);
+}
+
+.footer_copyright {
+    color: var(--color-white);
+    font-size: 20px;
+    margin-top: 20px;
+}
+
+.footer_copyright a {
+    color: var(--color-bg);
+    text-decoration: underline;
+    
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .permalinks {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .footer_socials {
+        gap: 10px;
+    }
+}
+
+
+
